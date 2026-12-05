@@ -34,7 +34,7 @@ Existing **Domain Generalization (DG)** approaches typically treat operating-con
 
 ---
 
-## 🧠 Methodology Overview
+## ⚙️ Methodology Overview
 
 ![Fig. 2. Architecture of the proposed CAAN](fig2.png)
 *Fig. 2. The structure of the proposed CAAN.*
