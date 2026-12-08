@@ -7,7 +7,7 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Accepted_Manuscript-brightgreen)](https://zhao62.github.io/Control-Aware-Affine-Network/Control-Aware-Affine-Network-Luo-2026.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/Control-Aware-Affine-Network/)
 [![Journal](https://img.shields.io/badge/Ships_and_Offshore_Structures-2026-orange)](https://doi.org/10.1080/17445302.2026.2748397)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
